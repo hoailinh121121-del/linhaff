@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Blog Sách Ăn Uống Lành Mạnh</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body{font-family:Arial,Helvetica,sans-serif;margin:0;background:#f4f7f5;color:#333}
+    header{background:#2f855a;color:white;padding:30px;text-align:center}
+    header h1{margin:0;font-size:2.2em}
+    nav{background:#276749;padding:12px;text-align:center}
+    nav a{color:white;margin:0 15px;text-decoration:none;font-weight:bold}
+    nav a:hover{text-decoration:underline}
+    .container{max-width:1000px;margin:40px auto;padding:0 20px}
+    .card{background:white;border-radius:15px;box-shadow:0 4px 12px rgba(0,0,0,0.08);padding:25px;margin-bottom:25px;transition:.3s}
+    .card:hover{transform:translateY(-5px)}
+    .card h2{margin-top:0;color:#2f855a}
+    .badge{display:inline-block;background:#c6f6d5;color:#22543d;padding:5px 10px;border-radius:999px;font-size:12px;margin-bottom:10px}
+    footer{background:#2f855a;color:white;text-align:center;padding:20px;margin-top:40px}
+    .btn{display:inline-block;margin-top:15px;background:#38a169;color:white;padding:10px 18px;border-radius:8px;text-decoration:none}
+    .btn:hover{background:#2f855a}
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>📚 Blog Sách Ăn Uống Lành Mạnh</h1>
+  <p>Khám phá những cuốn sách giúp bạn sống khỏe mỗi ngày</p>
+</header>
+
+<nav>
+  <a href="#">Trang chủ</a>
+  <a href="#">Sách nổi bật</a>
+  <a href="#">Review</a>
+  <a href="#">Giới thiệu</a>
+</nav>
+
+<div class="container">
+
+  <div class="card">
+    <span class="badge">Best Seller</span>
+    <h2>Eat Clean – Healthy Life</h2>
+    <p>Cuốn sách hướng dẫn xây dựng chế độ ăn uống khoa học, cân bằng dinh dưỡng và dễ áp dụng cho người bận rộn.</p>
+    <a href="#" class="btn">Đọc review</a>
+  </div>
+
+  <div class="card">
+    <span class="badge">Beginner Friendly</span>
+    <h2>Healthy Eating 101</h2>
+    <p>Sách dành cho người mới bắt đầu hành trình sống khỏe với thực đơn mẫu, công thức đơn giản và mẹo chọn thực phẩm sạch.</p>
+    <a href="#" class="btn">Đọc review</a>
+  </div>
+
+  <div class="card">
+    <span class="badge">Popular</span>
+    <h2>The Plant-Based Diet Guide</h2>
+    <p>Hướng dẫn chi tiết chế độ ăn thuần thực vật, lợi ích sức khỏe và kế hoạch ăn uống 7 ngày.</p>
+    <a href="#" class="btn">Đọc review</a>
+  </div>
+
+</div>
+
+<footer>
+  <p>© 2026 Blog Sách Sống Khỏe | Made with ♥</p>
+</footer>
+
+</body>
+</html>
